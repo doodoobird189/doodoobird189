@@ -22,10 +22,11 @@ I have a BEng in Electrical and Electronic Engineering (Data Engineering) from S
 | [**F1Tenth**](https://github.com/doodoobird189/F1Tenth) | Final-year project: TD3 and SAC agents race an F1TENTH car end to end from LiDAR | Fastest lap on every track, 1–6% ahead of tuned classical controllers. [Report](https://doodoobird189-portfolio.static.hf.space/assets/f1tenth/EthanJoule_F1TENTH_Report.pdf) · [Case study](https://doodoobird189-portfolio.static.hf.space/f1tenth.html) |
 | [**recommender**](https://github.com/doodoobird189/recommender) | Hybrid movie recommender: implicit ALS plus the MovieLens tag genome, on 32M ratings | +11% NDCG over ALS on a temporal split, with explanations for every pick. [Live demo](https://doodoobird189-movie-recommender.hf.space) · [Case study](https://doodoobird189-portfolio.static.hf.space/recommender.html) |
 | [**research-agent**](https://github.com/doodoobird189/research-agent) | CrewAI multi-agent pipeline that plans, researches, fact-checks and writes cited reports | Parallel researchers, typed handoffs, and fabricated sources caught in code. [Case study](https://doodoobird189-portfolio.static.hf.space/research-agent.html) |
+| [**wumpus-tracker**](https://github.com/doodoobird189/wumpus-tracker) | Tracks a hidden object through noisy, cluttered detections with a Hidden Markov Model, exact junction-tree inference and EM | 94% of 200 steps tracked exactly with unknown sensor parameters and blocked cells. [Report](https://doodoobird189-portfolio.static.hf.space/assets/wumpus/EthanJoule_Wumpus_Report.pdf) · [Case study](https://doodoobird189-portfolio.static.hf.space/wumpus.html) |
 
 ## Tech
 
-- **Machine learning:** PyTorch · TensorFlow · scikit-learn · reinforcement learning · recommender systems
+- **Machine learning:** PyTorch · TensorFlow · scikit-learn · reinforcement learning · recommender systems · probabilistic graphical models
 - **LLMs:** RAG · vector search (Qdrant) · LLM evaluation · CrewAI · OpenAI API
 - **Backend and data:** Python · SQL · FastAPI · Flask · Pydantic · Pandas
 - **MLOps and cloud:** Docker · GitHub Actions · Linux · GCP · Hugging Face
