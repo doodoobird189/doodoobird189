@@ -19,8 +19,8 @@
     <td width="50%" valign="top">
       <a href="https://doodoobird189-portfolio.static.hf.space/f1tenth.html">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-f1tenth-dark.png">
-          <img alt="The TD3 agent's racing line around the Spielberg circuit, drawn inside the track outline" src="assets/card-f1tenth-light.png" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-f1tenth-dark.gif">
+          <img alt="Animation of an F1TENTH car driving a full lap of Spielberg in simulation (Pure Pursuit baseline), with its LiDAR beams and trail" src="assets/card-f1tenth-light.gif" width="100%">
         </picture>
       </a>
       <h3><a href="https://github.com/doodoobird189/F1Tenth">Autonomous Racing with Deep RL</a></h3>
