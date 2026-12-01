@@ -76,9 +76,29 @@
 
 ## Tech
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,sklearn,fastapi,flask,docker,githubactions,linux,gcp,postgres,mongodb,git,latex&theme=dark">
-  <img alt="Python, C++, PyTorch, TensorFlow, scikit-learn, FastAPI, Flask, Docker, GitHub Actions, Linux, Google Cloud, PostgreSQL, MongoDB, Git, LaTeX" src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,sklearn,fastapi,flask,docker,githubactions,linux,gcp,postgres,mongodb,git,latex&theme=light">
-</picture>
-
-**Also:** RAG · vector search (Qdrant) · LLM evaluation · CrewAI · OpenAI API · reinforcement learning · recommender systems · probabilistic graphical models · Hugging Face
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Ccpp%2Ccs%2Cr%2Cjs&amp;theme=dark&amp;perline=8"><img alt="Python, C++, C#, R, JavaScript" height="40" src="https://skillicons.dev/icons?i=python%2Ccpp%2Ccs%2Cr%2Cjs&amp;theme=light&amp;perline=8"></picture><br>SQL</td>
+  </tr>
+  <tr>
+    <td><b>Machine learning</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch%2Ctensorflow%2Csklearn&amp;theme=dark&amp;perline=8"><img alt="PyTorch, TensorFlow, scikit-learn" height="40" src="https://skillicons.dev/icons?i=pytorch%2Ctensorflow%2Csklearn&amp;theme=light&amp;perline=8"></picture><br>Deep learning · Reinforcement learning · Recommender systems · Probabilistic graphical models</td>
+  </tr>
+  <tr>
+    <td><b>LLMs and GenAI</b></td>
+    <td>OpenAI API · RAG · NLP · Prompt engineering · LLM evaluation · AI agents (CrewAI) · Vector search</td>
+  </tr>
+  <tr>
+    <td><b>Data and backend</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Cflask&amp;theme=dark&amp;perline=8"><img alt="FastAPI, Flask" height="40" src="https://skillicons.dev/icons?i=fastapi%2Cflask&amp;theme=light&amp;perline=8"></picture><br>Pandas · NumPy · SciPy · Pydantic · REST APIs</td>
+  </tr>
+  <tr>
+    <td><b>MLOps and cloud</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithubactions%2Clinux%2Cubuntu%2Cgcp&amp;theme=dark&amp;perline=8"><img alt="Docker, Git, GitHub Actions, Linux, Ubuntu, Google Cloud" height="40" src="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithubactions%2Clinux%2Cubuntu%2Cgcp&amp;theme=light&amp;perline=8"></picture><br>Hugging Face · pytest</td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmongodb&amp;theme=dark&amp;perline=8"><img alt="PostgreSQL, MongoDB" height="40" src="https://skillicons.dev/icons?i=postgres%2Cmongodb&amp;theme=light&amp;perline=8"></picture><br>Microsoft SQL Server · Qdrant (vector database)</td>
+  </tr>
+</table>
