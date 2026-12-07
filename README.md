@@ -14,19 +14,32 @@
 
 ## Education
 
-**BEng Electrical and Electronic Engineering** (Data Engineering specialisation) · Stellenbosch University · Completed 2026
-<br><sub>Deep Learning · Probabilistic Graphical Models · Bayesian Inference · Time Series Analysis · Multivariate Statistics · Big Data Platforms · Distributed Systems · Databases &amp; Cloud Computing · Optimisation</sub>
+<table>
+  <tr>
+    <td width="100%"><b>BEng Electrical and Electronic Engineering</b><br>Data Engineering specialisation · Stellenbosch University<br><br>Coursework: Deep Learning · Probabilistic Graphical Models · Bayesian Inference · Time Series Analysis · Multivariate Statistics · Big Data Platforms · Distributed Systems · Databases &amp; Cloud Computing · Optimisation</td>
+  </tr>
+</table>
 
 ## Experience
 
-- **Junior Machine Learning Engineer** · Diamond Information Systems · <sub>Jul 2026 – Present</sub>
-  <br>Designed and built the RAG service behind **Muzi**, a multi-tenant education platform for South African schools: ingestion pipelines for curriculum documents and exam papers, hybrid search with reranking, and automated LLM evaluation in CI.
-- **Software Developer Intern** · Diamond Information Systems · <sub>Dec 2025 – Feb 2026</sub>
-  <br>REST API endpoints in .NET (C#) backed by Microsoft SQL Server.
-- **Teaching Assistant (Demi)** · Stellenbosch University · <sub>Aug 2025 – Nov 2025</sub>
-  <br>Ran tutorials and practicals and marked tests and assignments for Computer Programming 143 (C).
-- **Private Tutor**, Mathematics and Physical Sciences · Self-employed, online · <sub>2023 – 2026</sub>
-  <br>Grade 7–12 learners.
+<table>
+  <tr>
+    <td width="78%" valign="top"><b>Junior Machine Learning Engineer</b><br>Diamond Information Systems · Remote<br><br>Designed and built the RAG service behind <b>Muzi</b>, a multi-tenant education platform for South African schools: ingestion pipelines for curriculum documents and exam papers, hybrid search with reranking, and automated LLM evaluation in CI.</td>
+    <td width="22%" valign="top" align="right"><code>Jul 2026 – Present</code></td>
+  </tr>
+  <tr>
+    <td width="78%" valign="top"><b>Software Developer Intern</b><br>Diamond Information Systems · Johannesburg<br><br>REST API endpoints in .NET (C#) backed by Microsoft SQL Server.</td>
+    <td width="22%" valign="top" align="right"><code>Dec 2025 – Feb 2026</code></td>
+  </tr>
+  <tr>
+    <td width="78%" valign="top"><b>Teaching Assistant (Demi)</b><br>Stellenbosch University<br><br>Ran tutorials and practicals and marked tests and assignments for Computer Programming 143 (C).</td>
+    <td width="22%" valign="top" align="right"><code>Aug 2025 – Nov 2025</code></td>
+  </tr>
+  <tr>
+    <td width="78%" valign="top"><b>Private Tutor: Mathematics and Physical Sciences</b><br>Self-employed · Online<br><br>Tutored Grade 7–12 learners.</td>
+    <td width="22%" valign="top" align="right"><code>2023 – 2026</code></td>
+  </tr>
+</table>
 
 ## Featured projects
 
