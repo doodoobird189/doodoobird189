@@ -14,7 +14,7 @@
 
 ## Education
 
-**BEng Electrical and Electronic Engineering** (Data Engineering specialisation) · Stellenbosch University · Completed Nov 2026
+**BEng Electrical and Electronic Engineering** (Data Engineering specialisation) · Stellenbosch University · Completed 2026
 <br><sub>Deep Learning · Probabilistic Graphical Models · Bayesian Inference · Time Series Analysis · Multivariate Statistics · Big Data Platforms · Distributed Systems · Databases &amp; Cloud Computing · Optimisation</sub>
 
 ## Experience
