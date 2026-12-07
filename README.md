@@ -12,6 +12,22 @@
   <a href="https://www.ethanjoule.com/EthanJoule_CV.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-f6c177?style=for-the-badge"></a>
 </p>
 
+## Education
+
+**BEng Electrical and Electronic Engineering** (Data Engineering specialisation) · Stellenbosch University · Completed Nov 2026
+<br><sub>Deep Learning · Probabilistic Graphical Models · Bayesian Inference · Time Series Analysis · Multivariate Statistics · Big Data Platforms · Distributed Systems · Databases &amp; Cloud Computing · Optimisation</sub>
+
+## Experience
+
+- **Junior Machine Learning Engineer** · Diamond Information Systems · <sub>Jul 2026 – Present</sub>
+  <br>Designed and built the RAG service behind **Muzi**, a multi-tenant education platform for South African schools: ingestion pipelines for curriculum documents and exam papers, hybrid search with reranking, and automated LLM evaluation in CI.
+- **Software Developer Intern** · Diamond Information Systems · <sub>Dec 2025 – Feb 2026</sub>
+  <br>REST API endpoints in .NET (C#) backed by Microsoft SQL Server.
+- **Teaching Assistant (Demi)** · Stellenbosch University · <sub>Aug 2025 – Nov 2025</sub>
+  <br>Ran tutorials and practicals and marked tests and assignments for Computer Programming 143 (C).
+- **Private Tutor**, Mathematics and Physical Sciences · Self-employed, online · <sub>2023 – 2026</sub>
+  <br>Grade 7–12 learners.
+
 ## Featured projects
 
 <table>
@@ -74,7 +90,7 @@
   </tr>
 </table>
 
-## Tech
+## Skills
 
 <table>
   <tr>
