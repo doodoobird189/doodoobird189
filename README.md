@@ -108,7 +108,7 @@
 <table>
   <tr>
     <td><b>Languages</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Ccpp%2Ccs%2Cr%2Cjs&amp;theme=dark&amp;perline=8"><img alt="Python, C++, C#, R, JavaScript" height="40" src="https://skillicons.dev/icons?i=python%2Ccpp%2Ccs%2Cr%2Cjs&amp;theme=light&amp;perline=8"></picture><br>SQL</td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Ccpp%2Ccs%2Cr%2Cjs%2Cts&amp;theme=dark&amp;perline=8"><img alt="Python, C++, C#, R, JavaScript, TypeScript" height="40" src="https://skillicons.dev/icons?i=python%2Ccpp%2Ccs%2Cr%2Cjs%2Cts&amp;theme=light&amp;perline=8"></picture><br>SQL</td>
   </tr>
   <tr>
     <td><b>Machine learning</b></td>
