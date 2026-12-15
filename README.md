@@ -24,7 +24,7 @@
 
 <table>
   <tr>
-    <td width="78%" valign="top"><b>Junior Machine Learning Engineer</b><br>Diamond Information Systems · Remote<br><br>Designed and built the RAG service behind <b>Muzi</b>, a multi-tenant education platform for South African schools: ingestion pipelines for curriculum documents and exam papers, hybrid search with reranking, and automated LLM evaluation in CI.</td>
+    <td width="78%" valign="top"><b>Junior Machine Learning Engineer</b><br>Diamond Information Systems · Remote<br><br>Building the RAG service for a multi-tenant education platform in development for South African schools: ingestion pipelines for curriculum documents and exam papers, hybrid search with reranking, and automated LLM evaluation in CI.</td>
     <td width="22%" valign="top" align="right"><code>Jul 2026 – Present</code></td>
   </tr>
   <tr>
