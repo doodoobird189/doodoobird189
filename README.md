@@ -1,7 +1,7 @@
 <a href="https://www.ethanjoule.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Ethan Joule, Machine Learning Engineer. Building production RAG systems at Diamond Information Systems. BEng Electrical and Electronic Engineering (Data Engineering), Stellenbosch University. Into reinforcement learning, recommender systems and LLM agents. Open to Machine Learning Engineer roles, Johannesburg / Cape Town." src="assets/banner-light.svg" width="100%">
+    <img alt="Ethan Joule, Machine Learning Engineer. Building RAG systems at Diamond Information Systems. BEng Electrical and Electronic Engineering (Data Engineering), Stellenbosch University. Into reinforcement learning, recommender systems and LLM agents. Open to Machine Learning Engineer roles, Johannesburg / Cape Town." src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
@@ -16,7 +16,7 @@
 
 <table>
   <tr>
-    <td width="100%"><b>BEng Electrical and Electronic Engineering</b><br>Data Engineering specialisation · Stellenbosch University<br><br>Coursework: Deep Learning · Probabilistic Graphical Models · Bayesian Inference · Time Series Analysis · Multivariate Statistics · Big Data Platforms · Distributed Systems · Databases &amp; Cloud Computing · Optimisation</td>
+    <td width="100%"><b>BEng Electrical and Electronic Engineering</b><br>Data Engineering specialisation · Stellenbosch University<br><br><b>Coursework:</b> Deep Learning · Probabilistic Graphical Models · Bayesian Inference · Time Series Analysis · Multivariate Statistics · Big Data Platforms · Distributed Systems · Databases &amp; Cloud Computing · Optimisation</td>
   </tr>
 </table>
 
@@ -24,20 +24,20 @@
 
 <table>
   <tr>
-    <td width="78%" valign="top"><b>Junior Machine Learning Engineer</b><br>Diamond Information Systems · Remote<br><br>Building the RAG service for a multi-tenant education platform in development for South African schools: ingestion pipelines for curriculum documents and exam papers, hybrid search with reranking, and automated LLM evaluation in CI.</td>
-    <td width="22%" valign="top" align="right"><code>Jul 2026 – Present</code></td>
+    <td width="80%" valign="top"><b>Junior Machine Learning Engineer</b><br>Diamond Information Systems · Remote<br><br>Building the RAG service for a multi-tenant education platform in development for South African schools: ingestion pipelines for curriculum documents and exam papers, hybrid search with reranking, and automated LLM evaluation in CI.</td>
+    <td width="20%" valign="top" align="right"><code>Jul&nbsp;2026&nbsp;–&#8288;&nbsp;Present</code></td>
   </tr>
   <tr>
-    <td width="78%" valign="top"><b>Software Developer Intern</b><br>Diamond Information Systems · Johannesburg<br><br>REST API endpoints in .NET (C#) backed by Microsoft SQL Server.</td>
-    <td width="22%" valign="top" align="right"><code>Dec 2025 – Feb 2026</code></td>
+    <td width="80%" valign="top"><b>Software Developer Intern</b><br>Diamond Information Systems · Johannesburg<br><br>REST API endpoints in .NET (C#) backed by Microsoft SQL Server.</td>
+    <td width="20%" valign="top" align="right"><code>Dec&nbsp;2025&nbsp;–&#8288;&nbsp;Feb&nbsp;2026</code></td>
   </tr>
   <tr>
-    <td width="78%" valign="top"><b>Teaching Assistant (Demi)</b><br>Stellenbosch University<br><br>Ran tutorials and practicals and marked tests and assignments for Computer Programming 143 (C).</td>
-    <td width="22%" valign="top" align="right"><code>Aug 2025 – Nov 2025</code></td>
+    <td width="80%" valign="top"><b>Teaching Assistant (Demi)</b><br>Stellenbosch University<br><br>Ran tutorials and practicals and marked tests and assignments for Computer Programming 143 (C).</td>
+    <td width="20%" valign="top" align="right"><code>Aug&nbsp;2025&nbsp;–&#8288;&nbsp;Nov&nbsp;2025</code></td>
   </tr>
   <tr>
-    <td width="78%" valign="top"><b>Private Tutor: Mathematics and Physical Sciences</b><br>Self-employed · Online<br><br>Tutored Grade 7–12 learners.</td>
-    <td width="22%" valign="top" align="right"><code>2023 – 2026</code></td>
+    <td width="80%" valign="top"><b>Private Tutor: Mathematics and Physical Sciences</b><br>Self-employed · Online<br><br>Tutored Grade 7–12 learners.</td>
+    <td width="20%" valign="top" align="right"><code>2023&nbsp;–&#8288;&nbsp;2026</code></td>
   </tr>
 </table>
 
@@ -131,3 +131,9 @@
     <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmongodb&amp;theme=dark&amp;perline=8"><img alt="PostgreSQL, MongoDB" height="40" src="https://skillicons.dev/icons?i=postgres%2Cmongodb&amp;theme=light&amp;perline=8"></picture><br>Microsoft SQL Server · Qdrant (vector database)</td>
   </tr>
 </table>
+
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img alt="" src="assets/footer-light.svg" width="100%">
+</picture>
