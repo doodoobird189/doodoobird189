@@ -49,16 +49,15 @@
       <a href="https://www.ethanjoule.com/f1tenth.html">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/card-f1tenth-dark.gif">
-          <img alt="Animation of an F1TENTH car driving a full lap of Spielberg in simulation (Pure Pursuit baseline), with its LiDAR beams and trail" src="assets/card-f1tenth-light.gif" width="100%">
+          <img alt="Replay of one final-evaluation episode on Yas Marina: TD3 and Follow-the-Gap start together; Follow-the-Gap slows for the hairpin, TD3 arrives too fast and crashes" src="assets/card-f1tenth-light.gif" width="100%">
         </picture>
       </a>
       <h3><a href="https://github.com/doodoobird189/F1Tenth">Autonomous Racing with Deep RL</a></h3>
-      Final-year project: TD3 and SAC agents race an F1TENTH car end to end from LiDAR.
+      Final-year project, audited and rebuilt: TD3 and SAC race an F1TENTH car from LiDAR against tuned classical controllers, on 4 unseen tracks over 5 seeds.
       <br><br>
-      <b>Fastest lap on every track</b>, 1–6% ahead of tuned classical controllers.
+      RL was <b>up to 1.7% faster</b> on tracks like the training set, but finished <b>only 12–28% of laps</b> on Yas Marina. The classical controller won overall.
       <br><br>
       <a href="https://www.ethanjoule.com/f1tenth.html">Case study</a> ·
-      <a href="https://www.ethanjoule.com/assets/f1tenth/EthanJoule_F1TENTH_Report.pdf">Report</a> ·
       <a href="https://github.com/doodoobird189/F1Tenth">Code</a>
     </td>
     <td width="50%" valign="top">
