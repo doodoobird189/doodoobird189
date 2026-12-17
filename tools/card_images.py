@@ -6,7 +6,7 @@ Sources:
 - Wumpus: the portfolio's tools/wumpus_gif.py on the wumpus-tracker repo, then each frame
   centred on a 16:9 canvas.
 - Recommender: the portfolio's full-size app screenshot, mounted on a 16:9 paper mat.
-- Research: assets/card-research-*.svg are the source (already in Kanagawa colours); this only
+- Research: assets/card-research-kanagawa-*.svg are the source (already in Kanagawa colours); this only
   widens their viewBox to 16:9 if that has not been done.
 
 Usage: python3 tools/card_images.py [~/portfolio] [~/projects/F1Tenth] [~/projects/wumpus-tracker]
@@ -31,7 +31,7 @@ MAT = {"dark": ((31, 31, 40), (84, 84, 109)), "light": ((242, 236, 188), (201, 1
 
 def f1tenth(theme: str) -> None:
     replays, tracks = F1TENTH / "results/replays/main", F1TENTH / "data/tracks"
-    out = ASSETS / f"card-f1tenth-{theme}.gif"
+    out = ASSETS / f"card-f1tenth-kanagawa-{theme}.gif"
     subprocess.run([sys.executable, "-I", str(PORTFOLIO / "tools/f1tenth_replay_gif.py"),
                     str(tracks / "YasMarina/YasMarina_centerline.csv"), str(out), f"kanagawa-{theme}",
                     "--car", str(replays / "td3_1_YasMarina_0.npz"), "TD3 · seed 1", "rl",
@@ -76,7 +76,7 @@ def recommender(theme: str) -> None:
 
 
 def research(theme: str) -> None:
-    p = ASSETS / f"card-research-{theme}.svg"
+    p = ASSETS / f"card-research-kanagawa-{theme}.svg"
     s = p.read_text()
     s = s.replace('viewBox="-20 -75 960 600" width="800" height="500"', 'viewBox="-73.33 -75 1066.67 600" width="800" height="450"')
     s = s.replace('<rect x="-20" y="-75" width="960" height="600"', '<rect x="-73.33" y="-75" width="1066.67" height="600"')

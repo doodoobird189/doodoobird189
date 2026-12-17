@@ -1,7 +1,7 @@
 <a href="https://www.ethanjoule.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Ethan Joule, machine learning engineer, Johannesburg and Cape Town. Reinforcement learning, recommender systems, probabilistic models and LLM agents. Open to ML engineering roles." src="assets/banner-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-kanagawa-dark.svg">
+    <img alt="Ethan Joule, machine learning engineer, Johannesburg and Cape Town. Reinforcement learning, recommender systems, probabilistic models and LLM agents. Open to ML engineering roles." src="assets/banner-kanagawa-light.svg" width="100%">
   </picture>
 </a>
 
@@ -22,8 +22,8 @@
     <td width="50%" valign="top">
       <a href="https://www.ethanjoule.com/f1tenth.html">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-f1tenth-dark.gif">
-          <img alt="Replay of one final-evaluation episode on Yas Marina: TD3 and Follow-the-Gap start together; Follow-the-Gap slows for the hairpin, TD3 arrives too fast and crashes" src="assets/card-f1tenth-light.gif" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-f1tenth-kanagawa-dark.gif">
+          <img alt="Replay of one final-evaluation episode on Yas Marina: TD3 and Follow-the-Gap start together; Follow-the-Gap slows for the hairpin, TD3 arrives too fast and crashes" src="assets/card-f1tenth-kanagawa-light.gif" width="100%">
         </picture>
       </a>
       <picture>
@@ -74,8 +74,8 @@
     <td width="50%" valign="top">
       <a href="https://www.ethanjoule.com/research-agent.html">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-research-dark.svg">
-          <img alt="Pipeline diagram: planner, parallel researchers, a link check in code, fact checker and report writer" src="assets/card-research-light.svg" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-research-kanagawa-dark.svg">
+          <img alt="Pipeline diagram: planner, parallel researchers, a link check in code, fact checker and report writer" src="assets/card-research-kanagawa-light.svg" width="100%">
         </picture>
       </a>
       <picture>
@@ -107,6 +107,6 @@
 
 <br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img alt="" src="assets/footer-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-kanagawa-dark.svg">
+  <img alt="" src="assets/footer-kanagawa-light.svg" width="100%">
 </picture>

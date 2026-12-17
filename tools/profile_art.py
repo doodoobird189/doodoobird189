@@ -441,12 +441,12 @@ def footer(theme: str) -> str:
 
 if __name__ == "__main__":
     for theme in ("dark", "light"):
-        (ASSETS / f"banner-{theme}.svg").write_text(banner(theme))
+        (ASSETS / f"banner-kanagawa-{theme}.svg").write_text(banner(theme))
         (ASSETS / f"heading-projects-{theme}.svg").write_text(heading(theme, "01", "Projects", "built, measured, written up"))
         (ASSETS / f"heading-interests-{theme}.svg").write_text(heading(theme, "02", "Interests", "at the desk and off the clock"))
         for key in PROJECTS:
             (ASSETS / f"card-{key}-header-{theme}.svg").write_text(card_header(theme, key))
         (ASSETS / f"toolkit-{theme}.svg").write_text(toolkit(theme))
         (ASSETS / f"interests-{theme}.svg").write_text(interests(theme))
-        (ASSETS / f"footer-{theme}.svg").write_text(footer(theme))
+        (ASSETS / f"footer-kanagawa-{theme}.svg").write_text(footer(theme))
     print("ok")
