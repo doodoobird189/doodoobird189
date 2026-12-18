@@ -1,6 +1,7 @@
-"""Artwork for the GitHub profile README, in a woodblock-print style with the Kanagawa palette.
+"""Artwork for the GitHub profile README: a woodblock-print style in the Rose Pine palette of
+ethanjoule.com (Moon for dark, Dawn for light).
 
-Writes light and dark SVGs to ../assets/. All text is converted to outlines (Noto Serif Display
+Writes light and dark SVGs to ../assets/rosepine/. All text is converted to outlines (Noto Serif Display
 and Noto Sans, both SIL Open Font License) so it renders identically everywhere; the SVGs carry
 no fonts, scripts or external references, as GitHub requires.
 
@@ -18,7 +19,7 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
 
-ASSETS = Path(__file__).resolve().parent.parent / "assets"
+ASSETS = Path(__file__).resolve().parent.parent / "assets" / "rosepine"
 FONTS = {
     "display": "/usr/share/fonts/truetype/noto/NotoSerifDisplay-Regular.ttf",
     "display-italic": "/usr/share/fonts/truetype/noto/NotoSerifDisplay-Italic.ttf",
@@ -27,16 +28,16 @@ FONTS = {
     "sans-bold": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
 }
 
-# Kanagawa (rebelot/kanagawa.nvim): "wave" for dark, "lotus" for light.
+# Rose Pine (rose-pine.github.io), matching ethanjoule.com: Moon for dark, Dawn for light.
 PALETTE = {
-    "dark": dict(paper="#1F1F28", paper2="#2A2A37", ink="#DCD7BA", soft="#C8C093", muted="#727169",
-                 rule="#363646", deep="#16161D", wave1="#223249", wave2="#2D4F67", wave3="#7E9CD8",
-                 foam="#DCD7BA", aqua="#7AA89F", red="#C34043", gold="#E6C384", sakura="#D27E99",
-                 violet="#957FB8", green="#98BB6C", mountain="#363646", sky="#16161D", sealtext="#F2ECBC", grain="0.05"),
-    "light": dict(paper="#F2ECBC", paper2="#E5DDB0", ink="#43436C", soft="#545464", muted="#716E61",
-                  rule="#D5CEA3", deep="#E7DBA0", wave1="#9FB5C9", wave2="#4D699B", wave3="#6693BF",
-                  foam="#F9F5DC", aqua="#4E8CA2", red="#C84053", gold="#DE9800", sakura="#B35B79",
-                  violet="#624C83", green="#6F894E", mountain="#C9C3A0", sky="#E5DDB0", sealtext="#F9F5DC", grain="0.09"),
+    "dark": dict(paper="#232136", paper2="#2a273f", ink="#e0def4", soft="#c4a7e7", muted="#908caa", rule="#393552",
+                 deep="#1f1d2e", wave1="#2a3f5a", wave2="#3e8fb0", wave3="#9ccfd8", foam="#e0def4", aqua="#9ccfd8",
+                 red="#eb6f92", gold="#f6c177", sakura="#ea9a97", violet="#c4a7e7", green="#3e8fb0",
+                 mountain="#393552", sky="#1f1d2e", sealtext="#faf4ed", grain="0.05"),
+    "light": dict(paper="#faf4ed", paper2="#f2e9e1", ink="#575279", soft="#907aa9", muted="#797593", rule="#dfdad9",
+                  deep="#f2e9e1", wave1="#b4d0d4", wave2="#56949f", wave3="#286983", foam="#fffaf3", aqua="#56949f",
+                  red="#b4637a", gold="#ea9d34", sakura="#d7827e", violet="#907aa9", green="#286983",
+                  mountain="#ddd2e3", sky="#f2e9e1", sealtext="#fffaf3", grain="0.08"),
 }
 
 
@@ -186,8 +187,10 @@ def banner(theme: str) -> str:
     o.append(text("Ethan Joule", "display", 58, 40, 168, p["ink"]))
     o.append(text("Machine learning engineer", "display-italic", 24, 42, 204, p["soft"]))
     o.append(f'<line x1="42" y1="222" x2="120" y2="222" stroke="{p["red"]}" stroke-width="2.5"/>')
-    o.append(text("Reinforcement learning · recommender systems", "sans", 13.5, 42, 246, p["muted"]))
-    o.append(text("probabilistic models · LLM agents", "sans", 13.5, 42, 266, p["muted"]))
+    for i, line in enumerate(("Focused on LLM and retrieval systems, with a background",
+                              "in reinforcement learning, recommender systems and",
+                              "probabilistic models")):
+        o.append(text(line, "sans", 13.5, 42, 242 + i * 18.5, p["muted"]))
     o.append(text("JOHANNESBURG · CAPE TOWN", "sans-bold", 10.5, 108, 70, p["muted"], tracking=1.6))
     o.append(text("Open to ML engineering roles", "sans", 12, 108, 88, p["muted"]))
     return svg(W, H, "Ethan Joule, machine learning engineer, Johannesburg and Cape Town", "".join(o))
@@ -440,13 +443,14 @@ def footer(theme: str) -> str:
     return svg(W, H, "", "".join(o))
 
 if __name__ == "__main__":
+    ASSETS.mkdir(parents=True, exist_ok=True)
     for theme in ("dark", "light"):
-        (ASSETS / f"banner-kanagawa-{theme}.svg").write_text(banner(theme))
+        (ASSETS / f"banner-{theme}.svg").write_text(banner(theme))
         (ASSETS / f"heading-projects-{theme}.svg").write_text(heading(theme, "01", "Projects", "built, measured, written up"))
         (ASSETS / f"heading-interests-{theme}.svg").write_text(heading(theme, "02", "Interests", "at the desk and off the clock"))
         for key in PROJECTS:
             (ASSETS / f"card-{key}-header-{theme}.svg").write_text(card_header(theme, key))
         (ASSETS / f"toolkit-{theme}.svg").write_text(toolkit(theme))
         (ASSETS / f"interests-{theme}.svg").write_text(interests(theme))
-        (ASSETS / f"footer-kanagawa-{theme}.svg").write_text(footer(theme))
+        (ASSETS / f"footer-{theme}.svg").write_text(footer(theme))
     print("ok")

@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-73.33 -75 1066.67 600" width="800" height="450" role="img" aria-label="Research agent pipeline"><style>
-.d-node rect { fill: #E5DDB0; stroke-width: 1.6; }
-.d-iris rect { stroke: #624C83; } .d-foam rect { stroke: #4E8CA2; } .d-gold rect { stroke: #DE9800; stroke-dasharray: 6 4; }
-.d-love rect { stroke: #C84053; } .d-rose rect { stroke: #B35B79; }
-.d-q rect { fill: #F2ECBC; stroke: #C9C3A0; } .d-tool rect { fill: #F2ECBC; stroke: #C9C3A0; stroke-dasharray: 3 3; }
-.d-label { fill: #43436C; font: 600 14px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .d-sub { fill: #716E61; font: 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
-.d-edge path { fill: none; stroke: #C9C3A0; stroke-width: 1.6; } .d-arrowhead { fill: #C9C3A0; }
-.d-edge-label { fill: #716E61; font: 11px ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; } .d-leader { fill: none; stroke: #8A8980; stroke-width: 1; stroke-dasharray: 2 3; }
-.d-tool-edge path { fill: none; stroke: #8A8980; stroke-width: 1.2; stroke-dasharray: 2 4; }
-</style><rect x="-73.33" y="-75" width="1066.67" height="600" fill="#F2ECBC"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -75 960 600" width="800" height="500" role="img" aria-label="Research agent pipeline"><style>
+.d-node rect { fill: #f2e9e1; stroke-width: 1.6; }
+.d-iris rect { stroke: #907aa9; } .d-foam rect { stroke: #56949f; } .d-gold rect { stroke: #ea9d34; stroke-dasharray: 6 4; }
+.d-love rect { stroke: #b4637a; } .d-rose rect { stroke: #d7827e; }
+.d-q rect { fill: #faf4ed; stroke: #cecacd; } .d-tool rect { fill: #faf4ed; stroke: #cecacd; stroke-dasharray: 3 3; }
+.d-label { fill: #575279; font: 600 14px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .d-sub { fill: #797593; font: 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+.d-edge path { fill: none; stroke: #cecacd; stroke-width: 1.6; } .d-arrowhead { fill: #cecacd; }
+.d-edge-label { fill: #797593; font: 11px ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; } .d-leader { fill: none; stroke: #9893a5; stroke-width: 1; stroke-dasharray: 2 3; }
+.d-tool-edge path { fill: none; stroke: #9893a5; stroke-width: 1.2; stroke-dasharray: 2 4; }
+</style><rect x="-20" y="-75" width="960" height="600" fill="#faf4ed"/>
           
           <defs>
             <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
