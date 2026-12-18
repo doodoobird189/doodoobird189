@@ -30,7 +30,7 @@
         <source media="(prefers-color-scheme: dark)" srcset="assets/rosepine/card-f1tenth-header-dark.svg">
         <img alt="Autonomous Racing with Deep RL. Plus 1.7% faster on familiar tracks; 12 to 28% of laps finished on Yas Marina. PyTorch, Stable-Baselines3, Gymnasium." src="assets/rosepine/card-f1tenth-header-light.svg" width="100%">
       </picture>
-      My final-year project, audited and rebuilt: TD3 and SAC race an F1TENTH car from LiDAR against tuned classical controllers, on four tracks they never trained on. Fast where the corners look familiar; the classical controller won overall.
+      My final-year engineering project: TD3 and SAC agents race a simulated F1TENTH car, a 1:10-scale autonomous race car, from LiDAR alone, against tuned classical controllers on four tracks they never trained on. Fast where the corners look familiar; the classical controller won overall.
       <br><br>
       <a href="https://www.ethanjoule.com/f1tenth.html">Case study</a> ·
       <a href="https://github.com/doodoobird189/F1Tenth">Code</a>
